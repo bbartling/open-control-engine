@@ -14,7 +14,8 @@ pub struct LbnlSeries {
 /// Parse an LBNL Buildings `ReferenceResults` text file (`name=[v0,v1,...]` lines).
 pub fn parse_lbnl(path: &Path) -> LbnlSeries {
     let mut names = BTreeMap::new();
-    let text = fs::read_to_string(path).unwrap_or_else(|err| panic!("read {}: {err}", path.display()));
+    let text =
+        fs::read_to_string(path).unwrap_or_else(|err| panic!("read {}: {err}", path.display()));
     for line in text.lines() {
         let Some((name, rest)) = line.split_once("=[") else {
             continue;
@@ -70,7 +71,7 @@ fn output_map(frame: &CompletedFrame) -> BTreeMap<String, f64> {
 /// Occupancy schedule and seconds until next occupied period (Buildings validation plant).
 pub fn occupancy_schedule(t: f64) -> (bool, f64) {
     let s = ((t % 86400.0) + 86400.0) % 86400.0;
-    let occupied = s >= 7.0 * 3600.0 && s < 19.0 * 3600.0;
+    let occupied = (7.0 * 3600.0..19.0 * 3600.0).contains(&s);
     let t_nex = if s < 7.0 * 3600.0 {
         7.0 * 3600.0 - s
     } else {
@@ -234,7 +235,9 @@ pub fn tick_chilled_water_plant_reset(
     which: &str,
 ) -> ChilledWaterResetMatch {
     let mut engine = Engine::new();
-    engine.load_cxf(fixture).expect("load ChilledWaterPlantReset");
+    engine
+        .load_cxf(fixture)
+        .expect("load ChilledWaterPlantReset");
     let defs = engine.input_definitions().expect("input defs");
     let key = |n: &str| {
         defs.iter()
@@ -254,9 +257,7 @@ pub fn tick_chilled_water_plant_reset(
     let yref = &reference.names[col];
     let n = yref.len();
     let t1 = 9000.0;
-    let grid: Vec<f64> = (0..n)
-        .map(|i| t1 * (i as f64) / ((n - 1) as f64))
-        .collect();
+    let grid: Vec<f64> = (0..n).map(|i| t1 * (i as f64) / ((n - 1) as f64)).collect();
     let mut gi = 0usize;
     let mut samples: Vec<(f64, f64, Option<f64>)> = Vec::with_capacity(n);
     let mut prev: Option<f64> = None;
