@@ -40,6 +40,19 @@ and a gate that accepted any text would restore exactly the false assurance desc
 `development` carries **0.6.0** from GitHub #720 (issue #683) on: the entries below are 0.6.0's
 so far, and no tag is cut by the bump.
 
+### Verification
+
+- **Utilities.OptimalStart and G36 ChilledWaterPlantReset flatten-and-replay evidence** (branch
+  `feat/g36-optimal-start-chw-reset`, pending upstream PR). Four flattened `Utilities.OptimalStart`
+  specializations and a flattened `ChilledWaterPlantReset` (`nPum=2`) load as source-verified CXF;
+  ModelGraph goldens, vendored LBNL/Dymola reference traces, and closed-loop replay tests compare
+  `tOpt`, `optOn`, and `yChiWatPlaRes` with Buildings validation tolerances. Positive-start cooling
+  and both ChilledWaterPlantReset instances match **101/101**; negative-start `tOpt` on heating and
+  cooling is **documented** at the recorded 67/101 and 37/101 baselines until discrete-origin
+  semantics are fixed. TrimAndRespond **9.5 vs 9.6** at t = 2160 s is recorded in
+  `docs/design/g36-trim-and-respond-topt-golden.md` with OpenModelica 1.27.2 confirming the pinned
+  OCE golden.
+
 ### Facade
 
 - **Breaking, in place: `Topology` shares every identity instead of copying it** (GitHub #823,
@@ -3476,6 +3489,16 @@ so far, and no tag is cut by the bump.
 
 ### Verification
 
+- **Flattened OptimalStart and ChilledWaterPlantReset fixtures replay LBNL validation traces**
+  (fork contribution, 2026-12-01). Four `Utilities.OptimalStart` specializations and
+  `G36.Plants.Chillers.SetPoints.ChilledWaterPlantReset` (`nPum = 2`) load as monomorphic CXF
+  under `crates/oce-cxf/tests/fixtures/`. Closed-loop tests in `utilities_optimal_start_lbnl` and
+  `g36_chilled_water_plant_reset_lbnl` compare `tOpt`, `optOn`, and `yChiWatPlaRes` against
+  vendored Dymola reference exports (Buildings v11 validation models). Cooling at `t₀ = 0` and
+  both ChilledWaterPlantReset instances match **101/101**; negative simulation start times
+  document the known `tOpt` divergence (`docs/design/g36-trim-and-respond-topt-golden.md`). The
+  TrimAndRespond respond-step note at `t = 2160 s` records OpenModelica **1.27.2** confirmation of
+  the pinned **9.5** golden.
 - **`DVG-000008` is resolved against OpenModelica, and `DVG-000013` is registered open**
   (GitHub #821, issue #810). On the pinned Buildings classes, `Latch` and `Toggle`
   with `u = SampleTrigger(2 s)`, `clr = Not(SampleTrigger(2 s))` (`LatchClearPilot`) and with

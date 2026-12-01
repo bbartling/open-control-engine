@@ -470,6 +470,8 @@ CDL.Routing.RealVectorReplicator y5 -> goldens/CDL/Routing/RealVectorReplicator/
 CDL.Routing.RealVectorReplicator y6 -> goldens/CDL/Routing/RealVectorReplicator/y6.csv
 CDL.Types (fold-time, no CSV) -> goldens/CDL/Types/types.prov.json
 CDL.Utilities.Assert reference -> goldens/CDL/Utilities/Assert/reference.csv
+Utilities.optimal_start_cooling_positive_start lbnl_tOpt -> goldens/Utilities/optimal_start_cooling_positive_start/lbnl_tOpt.prov.json
+Utilities.optimal_start_heating lbnl_tOpt -> goldens/Utilities/optimal_start_heating/lbnl_tOpt.prov.json
 CDL.Utilities.Assert warning -> goldens/CDL/Utilities/Assert/warning.csv
 CDL.Utilities.SunRiseSet nextSunRise -> goldens/CDL/Utilities/SunRiseSet/nextSunRise.csv
 CDL.Utilities.SunRiseSet nextSunSet -> goldens/CDL/Utilities/SunRiseSet/nextSunSet.csv
@@ -568,6 +570,7 @@ G36/multizone_vav_economizer_modulations_return_fan_relief_damper outdoor_damper
 G36/multizone_vav_economizer_modulations_return_fan_relief_damper reference -> goldens/G36/multizone_vav_economizer_modulations_return_fan_relief_damper/reference.csv
 G36/multizone_vav_economizer_modulations_return_fan_relief_damper relief_damper_command -> goldens/G36/multizone_vav_economizer_modulations_return_fan_relief_damper/relief_damper_command.csv
 G36/multizone_vav_economizer_modulations_return_fan_relief_damper return_damper_command -> goldens/G36/multizone_vav_economizer_modulations_return_fan_relief_damper/return_damper_command.csv
+G36.chilled_water_plant_reset lbnl_yChiWatPlaRes -> goldens/G36/chilled_water_plant_reset/lbnl_yChiWatPlaRes.prov.json
 G36/multizone_vav_freeze_protection alarm_level -> goldens/G36/multizone_vav_freeze_protection/alarm_level.csv
 G36/multizone_vav_freeze_protection chilled_water_pump_enable -> goldens/G36/multizone_vav_freeze_protection/chilled_water_pump_enable.csv
 G36/multizone_vav_freeze_protection cooling_coil_command -> goldens/G36/multizone_vav_freeze_protection/cooling_coil_command.csv

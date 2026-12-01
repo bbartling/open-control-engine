@@ -1196,6 +1196,22 @@
       ]
     },
     {
+      "name": "chilled_water_plant_reset",
+      "status": "supported-runtime-sequence",
+      "class_path": "Buildings.Controls.OBC.ASHRAE.G36.Plants.Chillers.SetPoints.ChilledWaterPlantReset",
+      "source": "Buildings/Controls/OBC/ASHRAE/G36/Plants/Chillers/SetPoints/ChilledWaterPlantReset.mo",
+      "fixture": "crates/oce-cxf/tests/fixtures/g36/chilled_water_plant_reset.jsonld",
+      "top_id": "http://example.org#g36.source.chilled_water_plant_reset",
+      "supported_variant": "flattened explicit CXF with nPum=2 array connectors expanded to uChiWatPum_1/uChiWatPum_2, inlined TrimAndRespond have_hol=true, and scalar MultiAnd wiring",
+      "oracle_reference": "tools/golden-gen/goldens/G36/chilled_water_plant_reset/lbnl_yChiWatPlaRes.prov.json",
+      "oracle_test": "crates/oce-conformance/tests/g36_chilled_water_plant_reset_lbnl.rs",
+      "notes": [
+        "Runtime support is the checked-in flattened composite, not arbitrary Modelica parsing.",
+        "LBNL closed-loop replay matches Validation.ChilledWaterPlantReset plaRes and devRes yChiWatPlaRes traces 101/101 at 1 s steps with event-edge tolerance.",
+        "Evidence does not claim alternate nPum values without fixture specialization or raw vendored modelica-json documents without flattening."
+      ]
+    },
+    {
       "name": "trim_and_respond_have_hol_false",
       "status": "supported-runtime-sequence",
       "class_path": "Buildings.Controls.OBC.ASHRAE.G36.Generic.TrimAndRespond",
@@ -2294,6 +2310,29 @@
       "notes": [
         "Evidence proves restricted explicit-CXF composite import, facade load/simulation support, independent oracle matching, and determinism golden coverage.",
         "Evidence does not claim arbitrary .mo parsing, non-water heating or cooling coil variants, or alternate PlantRequests parameterizations."
+      ]
+    },
+    {
+      "name": "chilled_water_plant_reset",
+      "status": "supported-runtime-sequence",
+      "class_path": "Buildings.Controls.OBC.ASHRAE.G36.Plants.Chillers.SetPoints.ChilledWaterPlantReset",
+      "source": "Buildings/Controls/OBC/ASHRAE/G36/Plants/Chillers/SetPoints/ChilledWaterPlantReset.mo",
+      "fixture": "crates/oce-cxf/tests/fixtures/g36/chilled_water_plant_reset.jsonld",
+      "top_id": "http://example.org#g36.source.chilled_water_plant_reset",
+      "fixture_top_child_count": 50,
+      "active_block_count": 50,
+      "input_count": 4,
+      "output_count": 1,
+      "supported_variant": "flattened explicit CXF for nPum=2 with scalar pump inputs and inlined TrimAndRespond",
+      "modelgraph_golden": "crates/oce-cxf/tests/fixtures/golden/g36_chilled_water_plant_reset.modelgraph.txt",
+      "resolver_test": "crates/oce-cxf/tests/resolve_g36_chilled_water_plant_reset.rs",
+      "oracle_status": "complete",
+      "supported_runtime_sequence": true,
+      "oracle_reference": "tools/golden-gen/goldens/G36/chilled_water_plant_reset/lbnl_yChiWatPlaRes.prov.json",
+      "conformance_test": "crates/oce-conformance/tests/g36_chilled_water_plant_reset_lbnl.rs",
+      "notes": [
+        "Evidence proves flattened composite import and LBNL/Dymola closed-loop replay for both validation instances.",
+        "Evidence does not claim unflattened modelica-json class documents or arbitrary nPum without Rule-7 expansion."
       ]
     },
     {

@@ -365,8 +365,9 @@ composite support."
 
 Concretely, what exists today is:
 
-- **43 pre-specialized runtime variants** (`runtime_sequences`, all status
-  `supported-runtime-sequence`) over **31 distinct canonical class paths**.
+- **44 pre-specialized runtime variants** (`runtime_sequences`, all status
+  `supported-runtime-sequence`) over **32 distinct canonical class paths** (including
+  `Plants.Chillers.SetPoints.ChilledWaterPlantReset` as flattened explicit CXF).
 - **3 hand-authored fixture-only fragments** (`fixture_only_sequences`, status
   `supported-fixture-only`): `ahu_supply_air_temp_reset`, `ahu_economizer`, and `vav_single_zone`.
   Each carries `canonical_g36_class_path_status:
@@ -384,6 +385,12 @@ reaches every sequence built on `Generic.TrimAndRespond`: its documentation says
 `UnitDelay`, so a device-off window that holds no `samplePeriod` instant does not reseed it. After
 the re-armed delay the reset resumes from the stale pre-trip value, not from `iniSet`. OCE follows
 the `.mo` graph, not the prose (GitHub issue #354).
+
+**Utilities.OptimalStart** (four flattened specializations under
+`crates/oce-cxf/tests/fixtures/utilities/`) is source-verified composite import evidence with LBNL
+closed-loop replay for the Buildings validation plants; it is not a CDL elementary block registry
+row. Negative simulation start times remain a documented `tOpt` divergence until discrete sample
+origin semantics are resolved (`docs/design/g36-trim-and-respond-topt-golden.md`).
 
 All of them are **pre-flattened CXF at specific parameterizations**. A variant is a fixture at a
 fixed set of parameter values, not a general instantiation of the class.

@@ -1,0 +1,417 @@
+blocks: 50
+  B0 decl=0 class=CDL.Reals.Sources.Constant instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.con1")
+    inputs=[] outputs=["ConnectorId(0)"]
+    param k=Real(0x0000000000000000)
+  B1 decl=1 class=CDL.Logical.MultiAnd instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.mulAnd")
+    inputs=["ConnectorId(1)", "ConnectorId(2)"] outputs=["ConnectorId(3)"]
+    param nin=Integer(2)
+  B2 decl=2 class=CDL.Logical.Not instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.not1_1")
+    inputs=["ConnectorId(4)"] outputs=["ConnectorId(5)"]
+  B3 decl=3 class=CDL.Logical.Not instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.not1_2")
+    inputs=["ConnectorId(6)"] outputs=["ConnectorId(7)"]
+  B4 decl=4 class=CDL.Logical.Not instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.not2")
+    inputs=["ConnectorId(8)"] outputs=["ConnectorId(9)"]
+  B5 decl=5 class=CDL.Reals.Switch instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.swi1")
+    inputs=["ConnectorId(10)", "ConnectorId(11)", "ConnectorId(12)"] outputs=["ConnectorId(13)"]
+  B6 decl=6 class=CDL.Reals.Abs instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.abs")
+    inputs=["ConnectorId(14)"] outputs=["ConnectorId(15)"]
+  B7 decl=7 class=CDL.Reals.Abs instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.abs1")
+    inputs=["ConnectorId(16)"] outputs=["ConnectorId(17)"]
+  B8 decl=8 class=CDL.Reals.Add instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.add1")
+    inputs=["ConnectorId(18)", "ConnectorId(19)"] outputs=["ConnectorId(20)"]
+  B9 decl=9 class=CDL.Reals.Add instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.add2")
+    inputs=["ConnectorId(21)", "ConnectorId(22)"] outputs=["ConnectorId(23)"]
+  B10 decl=10 class=CDL.Logical.And instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.and2")
+    inputs=["ConnectorId(24)", "ConnectorId(25)"] outputs=["ConnectorId(26)"]
+  B11 decl=11 class=CDL.Utilities.Assert instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.assMes")
+    inputs=["ConnectorId(27)"] outputs=[]
+    param message=String("Trim amount triAmo and respond amount resAmo must have opposite signs.")
+  B12 decl=12 class=CDL.Utilities.Assert instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.assMes2")
+    inputs=["ConnectorId(28)"] outputs=[]
+    param message=String("Respond amount resAmo and maximum respond amount maxRes must have same sign.")
+  B13 decl=13 class=CDL.Reals.Subtract instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.difReqIgnReq")
+    inputs=["ConnectorId(29)", "ConnectorId(30)"] outputs=["ConnectorId(31)"]
+  B14 decl=14 class=CDL.Reals.MultiplyByParameter instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.gai")
+    inputs=["ConnectorId(32)"] outputs=["ConnectorId(33)"]
+    param k=Real(0xbff0000000000000)
+  B15 decl=15 class=CDL.Reals.GreaterThreshold instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.greThr")
+    inputs=["ConnectorId(34)"] outputs=["ConnectorId(35)"]
+  B16 decl=16 class=CDL.Reals.GreaterThreshold instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.greThr1")
+    inputs=["ConnectorId(36)"] outputs=["ConnectorId(37)"]
+  B17 decl=17 class=CDL.Reals.GreaterThreshold instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.greThr2")
+    inputs=["ConnectorId(38)"] outputs=["ConnectorId(39)"]
+  B18 decl=18 class=CDL.Reals.Sources.Constant instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.iniSetCon")
+    inputs=[] outputs=["ConnectorId(40)"]
+    param k=Real(0x3ff0000000000000)
+  B19 decl=19 class=CDL.Conversions.IntegerToReal instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.intToRea")
+    inputs=["ConnectorId(41)"] outputs=["ConnectorId(42)"]
+  B20 decl=20 class=CDL.Logical.Latch instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.lat")
+    inputs=["ConnectorId(44)", "ConnectorId(43)"] outputs=["ConnectorId(45)"]
+  B21 decl=21 class=CDL.Reals.LessThreshold instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.lesThr1")
+    inputs=["ConnectorId(46)"] outputs=["ConnectorId(47)"]
+  B22 decl=22 class=CDL.Reals.Max instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.maxInp")
+    inputs=["ConnectorId(48)", "ConnectorId(49)"] outputs=["ConnectorId(50)"]
+  B23 decl=23 class=CDL.Reals.Sources.Constant instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.maxResCon")
+    inputs=[] outputs=["ConnectorId(51)"]
+    param k=Real(0x3fb1eb851eb851ec)
+  B24 decl=24 class=CDL.Reals.Sources.Constant instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.maxSetCon")
+    inputs=[] outputs=["ConnectorId(52)"]
+    param k=Real(0x3ff0000000000000)
+  B25 decl=25 class=CDL.Reals.Min instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.min1")
+    inputs=["ConnectorId(53)", "ConnectorId(54)"] outputs=["ConnectorId(55)"]
+  B26 decl=26 class=CDL.Reals.Min instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.minInp")
+    inputs=["ConnectorId(56)", "ConnectorId(57)"] outputs=["ConnectorId(58)"]
+  B27 decl=27 class=CDL.Reals.Sources.Constant instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.minSetCon")
+    inputs=[] outputs=["ConnectorId(59)"]
+    param k=Real(0x0000000000000000)
+  B28 decl=28 class=CDL.Reals.Switch instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.netRes")
+    inputs=["ConnectorId(60)", "ConnectorId(61)", "ConnectorId(62)"] outputs=["ConnectorId(63)"]
+  B29 decl=29 class=CDL.Logical.Not instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.not1")
+    inputs=["ConnectorId(64)"] outputs=["ConnectorId(65)"]
+  B30 decl=30 class=CDL.Logical.Not instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.notHol")
+    inputs=["ConnectorId(66)"] outputs=["ConnectorId(67)"]
+  B31 decl=31 class=CDL.Logical.And instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.notHolAndTic")
+    inputs=["ConnectorId(68)", "ConnectorId(69)"] outputs=["ConnectorId(70)"]
+  B32 decl=32 class=CDL.Reals.Sources.Constant instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.numIgnReqCon")
+    inputs=[] outputs=["ConnectorId(71)"]
+    param k=Real(0x4000000000000000)
+  B33 decl=33 class=CDL.Reals.Multiply instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.pro")
+    inputs=["ConnectorId(72)", "ConnectorId(73)"] outputs=["ConnectorId(74)"]
+  B34 decl=34 class=CDL.Reals.Multiply instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.pro1")
+    inputs=["ConnectorId(75)", "ConnectorId(76)"] outputs=["ConnectorId(77)"]
+  B35 decl=35 class=CDL.Reals.Multiply instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.pro2")
+    inputs=["ConnectorId(78)", "ConnectorId(79)"] outputs=["ConnectorId(80)"]
+  B36 decl=36 class=CDL.Reals.Sources.Constant instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.resAmoCon")
+    inputs=[] outputs=["ConnectorId(81)"]
+    param k=Real(0x3f9eb851eb851eb8)
+  B37 decl=37 class=CDL.Logical.Sources.SampleTrigger instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.samTri")
+    inputs=[] outputs=["ConnectorId(82)"]
+    param period=Real(0x4072c00000000000)
+    param shift=Real(0x0000000000000000)
+  B38 decl=38 class=CDL.Discrete.Sampler instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.sampler")
+    inputs=["ConnectorId(83)"] outputs=["ConnectorId(84)"]
+    param samplePeriod=Real(0x4072c00000000000)
+  B39 decl=39 class=CDL.Reals.Switch instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.swi")
+    inputs=["ConnectorId(85)", "ConnectorId(86)", "ConnectorId(87)"] outputs=["ConnectorId(88)"]
+  B40 decl=40 class=CDL.Reals.Switch instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.swi1")
+    inputs=["ConnectorId(89)", "ConnectorId(90)", "ConnectorId(91)"] outputs=["ConnectorId(92)"]
+  B41 decl=41 class=CDL.Reals.Switch instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.swi2")
+    inputs=["ConnectorId(93)", "ConnectorId(94)", "ConnectorId(95)"] outputs=["ConnectorId(96)"]
+  B42 decl=42 class=CDL.Reals.Switch instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.swi3")
+    inputs=["ConnectorId(97)", "ConnectorId(98)", "ConnectorId(99)"] outputs=["ConnectorId(100)"]
+  B43 decl=43 class=CDL.Reals.Switch instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.swiHol")
+    inputs=["ConnectorId(101)", "ConnectorId(102)", "ConnectorId(103)"] outputs=["ConnectorId(104)"]
+  B44 decl=44 class=CDL.Logical.TrueDelay instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.tim")
+    inputs=["ConnectorId(105)"] outputs=["ConnectorId(106)"]
+    param delayOnInit=Boolean(true)
+    param delayTime=Real(0x4092c00000000000)
+  B45 decl=45 class=CDL.Reals.Sources.Constant instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.triAmoCon")
+    inputs=[] outputs=["ConnectorId(107)"]
+    param k=Real(0xbf947ae147ae147b)
+  B46 decl=46 class=CDL.Logical.TrueFalseHold instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.truHol")
+    inputs=["ConnectorId(108)"] outputs=["ConnectorId(109)"]
+    param falseHoldDuration=Real(0x0000000000000000)
+    param trueHoldDuration=Real(0x408c200000000000)
+  B47 decl=47 class=CDL.Discrete.UnitDelay instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.uniDel")
+    inputs=["ConnectorId(110)"] outputs=["ConnectorId(111)"]
+    param samplePeriod=Real(0x4072c00000000000)
+    param y_start=Real(0x3ff0000000000000)
+  B48 decl=48 class=CDL.Reals.Sources.Constant instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.zer")
+    inputs=[] outputs=["ConnectorId(112)"]
+    param k=Real(0x0000000000000000)
+  B49 decl=49 class=CDL.Reals.Sources.Constant instance_iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.zerTri")
+    inputs=[] outputs=["ConnectorId(113)"]
+    param k=Real(0x0000000000000000)
+connectors: 114
+  C0 block=B0 dir=Out type=Real decl=0 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.con1.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C1 block=B1 dir=In type=Boolean decl=1 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.mulAnd.u1")
+    attrs=Boolean
+  C2 block=B1 dir=In type=Boolean decl=2 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.mulAnd.u2")
+    attrs=Boolean
+  C3 block=B1 dir=Out type=Boolean decl=3 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.mulAnd.y")
+    attrs=Boolean
+  C4 block=B2 dir=In type=Boolean decl=4 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.uChiWatPum_1")
+    attrs=Boolean
+  C5 block=B2 dir=Out type=Boolean decl=5 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.not1_1.y")
+    attrs=Boolean
+  C6 block=B3 dir=In type=Boolean decl=6 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.uChiWatPum_2")
+    attrs=Boolean
+  C7 block=B3 dir=Out type=Boolean decl=7 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.not1_2.y")
+    attrs=Boolean
+  C8 block=B4 dir=In type=Boolean decl=8 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.not2.u")
+    attrs=Boolean
+  C9 block=B4 dir=Out type=Boolean decl=9 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.not2.y")
+    attrs=Boolean
+  C10 block=B5 dir=In type=Real decl=10 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.swi1.u1")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C11 block=B5 dir=In type=Boolean decl=11 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.swi1.u2")
+    attrs=Boolean
+  C12 block=B5 dir=In type=Real decl=12 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.swi1.u3")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C13 block=B5 dir=Out type=Real decl=13 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.swi1.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C14 block=B6 dir=In type=Real decl=14 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.abs.u")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C15 block=B6 dir=Out type=Real decl=15 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.abs.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C16 block=B7 dir=In type=Real decl=16 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.abs1.u")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C17 block=B7 dir=Out type=Real decl=17 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.abs1.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C18 block=B8 dir=In type=Real decl=18 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.add1.u1")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C19 block=B8 dir=In type=Real decl=19 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.add1.u2")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C20 block=B8 dir=Out type=Real decl=20 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.add1.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C21 block=B9 dir=In type=Real decl=21 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.add2.u1")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C22 block=B9 dir=In type=Real decl=22 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.add2.u2")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C23 block=B9 dir=Out type=Real decl=23 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.add2.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C24 block=B10 dir=In type=Boolean decl=24 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.and2.u1")
+    attrs=Boolean
+  C25 block=B10 dir=In type=Boolean decl=25 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.and2.u2")
+    attrs=Boolean
+  C26 block=B10 dir=Out type=Boolean decl=26 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.and2.y")
+    attrs=Boolean
+  C27 block=B11 dir=In type=Boolean decl=27 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.assMes.u")
+    attrs=Boolean
+  C28 block=B12 dir=In type=Boolean decl=28 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.assMes2.u")
+    attrs=Boolean
+  C29 block=B13 dir=In type=Real decl=29 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.difReqIgnReq.u1")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C30 block=B13 dir=In type=Real decl=30 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.difReqIgnReq.u2")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C31 block=B13 dir=Out type=Real decl=31 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.difReqIgnReq.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C32 block=B14 dir=In type=Real decl=32 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.gai.u")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C33 block=B14 dir=Out type=Real decl=33 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.gai.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C34 block=B15 dir=In type=Real decl=34 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.greThr.u")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C35 block=B15 dir=Out type=Boolean decl=35 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.greThr.y")
+    attrs=Boolean
+  C36 block=B16 dir=In type=Real decl=36 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.greThr1.u")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C37 block=B16 dir=Out type=Boolean decl=37 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.greThr1.y")
+    attrs=Boolean
+  C38 block=B17 dir=In type=Real decl=38 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.greThr2.u")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C39 block=B17 dir=Out type=Boolean decl=39 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.greThr2.y")
+    attrs=Boolean
+  C40 block=B18 dir=Out type=Real decl=40 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.iniSetCon.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C41 block=B19 dir=In type=Integer decl=41 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.TChiWatSupResReq")
+    attrs=Integer(min=None max=None)
+  C42 block=B19 dir=Out type=Real decl=42 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.intToRea.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C43 block=B20 dir=In type=Boolean decl=43 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.lat.clr")
+    attrs=Boolean
+  C44 block=B20 dir=In type=Boolean decl=44 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.lat.u")
+    attrs=Boolean
+  C45 block=B20 dir=Out type=Boolean decl=45 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.lat.y")
+    attrs=Boolean
+  C46 block=B21 dir=In type=Real decl=46 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.lesThr1.u")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C47 block=B21 dir=Out type=Boolean decl=47 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.lesThr1.y")
+    attrs=Boolean
+  C48 block=B22 dir=In type=Real decl=48 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.maxInp.u1")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C49 block=B22 dir=In type=Real decl=49 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.maxInp.u2")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C50 block=B22 dir=Out type=Real decl=50 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.maxInp.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C51 block=B23 dir=Out type=Real decl=51 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.maxResCon.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C52 block=B24 dir=Out type=Real decl=52 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.maxSetCon.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C53 block=B25 dir=In type=Real decl=53 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.min1.u1")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C54 block=B25 dir=In type=Real decl=54 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.min1.u2")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C55 block=B25 dir=Out type=Real decl=55 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.min1.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C56 block=B26 dir=In type=Real decl=56 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.minInp.u1")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C57 block=B26 dir=In type=Real decl=57 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.minInp.u2")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C58 block=B26 dir=Out type=Real decl=58 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.minInp.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C59 block=B27 dir=Out type=Real decl=59 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.minSetCon.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C60 block=B28 dir=In type=Real decl=60 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.netRes.u1")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C61 block=B28 dir=In type=Boolean decl=61 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.netRes.u2")
+    attrs=Boolean
+  C62 block=B28 dir=In type=Real decl=62 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.netRes.u3")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C63 block=B28 dir=Out type=Real decl=63 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.netRes.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C64 block=B29 dir=In type=Boolean decl=64 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.not1.u")
+    attrs=Boolean
+  C65 block=B29 dir=Out type=Boolean decl=65 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.not1.y")
+    attrs=Boolean
+  C66 block=B30 dir=In type=Boolean decl=66 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.notHol.u")
+    attrs=Boolean
+  C67 block=B30 dir=Out type=Boolean decl=67 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.notHol.y")
+    attrs=Boolean
+  C68 block=B31 dir=In type=Boolean decl=68 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.notHolAndTic.u1")
+    attrs=Boolean
+  C69 block=B31 dir=In type=Boolean decl=69 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.notHolAndTic.u2")
+    attrs=Boolean
+  C70 block=B31 dir=Out type=Boolean decl=70 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.notHolAndTic.y")
+    attrs=Boolean
+  C71 block=B32 dir=Out type=Real decl=71 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.numIgnReqCon.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C72 block=B33 dir=In type=Real decl=72 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.pro.u1")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C73 block=B33 dir=In type=Real decl=73 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.pro.u2")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C74 block=B33 dir=Out type=Real decl=74 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.pro.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C75 block=B34 dir=In type=Real decl=75 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.pro1.u1")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C76 block=B34 dir=In type=Real decl=76 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.pro1.u2")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C77 block=B34 dir=Out type=Real decl=77 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.pro1.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C78 block=B35 dir=In type=Real decl=78 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.pro2.u1")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C79 block=B35 dir=In type=Real decl=79 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.pro2.u2")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C80 block=B35 dir=Out type=Real decl=80 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.pro2.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C81 block=B36 dir=Out type=Real decl=81 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.resAmoCon.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C82 block=B37 dir=Out type=Boolean decl=82 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.samTri.y")
+    attrs=Boolean
+  C83 block=B38 dir=In type=Real decl=83 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.sampler.u")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C84 block=B38 dir=Out type=Real decl=84 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.sampler.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C85 block=B39 dir=In type=Real decl=85 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.swi.u1")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C86 block=B39 dir=In type=Boolean decl=86 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.swi.u2")
+    attrs=Boolean
+  C87 block=B39 dir=In type=Real decl=87 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.swi.u3")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C88 block=B39 dir=Out type=Real decl=88 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.swi.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C89 block=B40 dir=In type=Real decl=89 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.swi1.u1")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C90 block=B40 dir=In type=Boolean decl=90 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.swi1.u2")
+    attrs=Boolean
+  C91 block=B40 dir=In type=Real decl=91 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.swi1.u3")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C92 block=B40 dir=Out type=Real decl=92 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.swi1.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C93 block=B41 dir=In type=Real decl=93 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.swi2.u1")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C94 block=B41 dir=In type=Boolean decl=94 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.swi2.u2")
+    attrs=Boolean
+  C95 block=B41 dir=In type=Real decl=95 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.swi2.u3")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C96 block=B41 dir=Out type=Real decl=96 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.swi2.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C97 block=B42 dir=In type=Real decl=97 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.swi3.u1")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C98 block=B42 dir=In type=Boolean decl=98 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.swi3.u2")
+    attrs=Boolean
+  C99 block=B42 dir=In type=Real decl=99 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.swi3.u3")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C100 block=B42 dir=Out type=Real decl=100 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.swi3.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C101 block=B43 dir=In type=Real decl=101 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.swiHol.u1")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C102 block=B43 dir=In type=Boolean decl=102 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.swiHol.u2")
+    attrs=Boolean
+  C103 block=B43 dir=In type=Real decl=103 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.swiHol.u3")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C104 block=B43 dir=Out type=Real decl=104 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.swiHol.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C105 block=B44 dir=In type=Boolean decl=105 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.tim.u")
+    attrs=Boolean
+  C106 block=B44 dir=Out type=Boolean decl=106 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.tim.y")
+    attrs=Boolean
+  C107 block=B45 dir=Out type=Real decl=107 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.triAmoCon.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C108 block=B46 dir=In type=Boolean decl=108 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.chaPro")
+    attrs=Boolean
+  C109 block=B46 dir=Out type=Boolean decl=109 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.truHol.y")
+    attrs=Boolean
+  C110 block=B47 dir=In type=Real decl=110 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.uniDel.u")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C111 block=B47 dir=Out type=Real decl=111 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.uniDel.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C112 block=B48 dir=Out type=Real decl=112 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.zer.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+  C113 block=B49 dir=Out type=Real decl=113 iri=Some("http://example.org#g36.source.chilled_water_plant_reset.triRes.zerTri.y")
+    attrs=Real(unit=None quantity=None display_unit=None min=- max=- nominal=- unbounded=None)
+connections: 62
+  C0 -> C12
+  C3 -> C8
+  C5 -> C1
+  C7 -> C2
+  C9 -> C11
+  C9 -> C64
+  C9 -> C105
+  C15 -> C73
+  C17 -> C57
+  C20 -> C53
+  C23 -> C60
+  C26 -> C61
+  C31 -> C34
+  C31 -> C72
+  C33 -> C99
+  C35 -> C25
+  C37 -> C98
+  C39 -> C28
+  C40 -> C87
+  C40 -> C93
+  C42 -> C83
+  C45 -> C102
+  C47 -> C27
+  C50 -> C95
+  C51 -> C16
+  C51 -> C79
+  C52 -> C54
+  C55 -> C48
+  C58 -> C32
+  C58 -> C97
+  C59 -> C49
+  C63 -> C103
+  C65 -> C94
+  C67 -> C68
+  C70 -> C43
+  C71 -> C30
+  C74 -> C56
+  C77 -> C46
+  C80 -> C38
+  C81 -> C14
+  C81 -> C36
+  C81 -> C76
+  C81 -> C78
+  C82 -> C44
+  C82 -> C69
+  C84 -> C29
+  C88 -> C10
+  C92 -> C62
+  C96 -> C85
+  C96 -> C110
+  C100 -> C22
+  C104 -> C19
+  C106 -> C86
+  C106 -> C90
+  C106 -> C24
+  C107 -> C21
+  C107 -> C75
+  C107 -> C89
+  C109 -> C66
+  C111 -> C18
+  C112 -> C101
+  C113 -> C91
+external_inputs: [41, 108, 4, 6]
