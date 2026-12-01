@@ -54,6 +54,7 @@ mod exact;
 mod funnel;
 mod g36_air_economizer_high_limits_determinism;
 mod g36_air_economizer_high_limits_funnel;
+mod g36_chilled_water_plant_reset_lbnl;
 mod g36_conformance_report;
 mod g36_cooling_only_active_air_flow_determinism;
 mod g36_cooling_only_active_air_flow_funnel;
@@ -65,7 +66,6 @@ mod g36_cooling_only_dampers_determinism;
 mod g36_cooling_only_dampers_funnel;
 mod g36_cooling_only_system_requests_determinism;
 mod g36_cooling_only_system_requests_oracle;
-mod g36_chilled_water_plant_reset_lbnl;
 mod g36_determinism;
 mod g36_economizer_controller_determinism;
 mod g36_economizer_controller_funnel;
@@ -133,11 +133,11 @@ mod per_block_routing_reals;
 mod per_block_routing_typed;
 mod per_block_source_timetable;
 mod per_block_utilities_assert;
-mod utilities_optimal_start_lbnl;
 mod pulse_event_documents;
 mod pulse_event_init_documents;
 mod sample_trigger_event_inputs;
 mod tiers;
+mod utilities_optimal_start_lbnl;
 
 /// The test binaries a workflow, a gate step or a recorded command selects by name. Each stays a
 /// `[[test]]` target of its own: folded into this binary, `--test <name>` would fail, and the

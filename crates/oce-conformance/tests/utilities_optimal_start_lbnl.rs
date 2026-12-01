@@ -65,10 +65,7 @@ fn utilities_optimal_start_cooling_negative_start_documents_topt_divergence() {
         sign: -1.0,
         t_set_hea: 294.15,
         t_set_coo: 297.15,
-        t_out: |t| {
-            301.15
-                + 5.0 * ((2.0 * std::f64::consts::PI * (t + 691200.0)) / 86400.0).sin()
-        },
+        t_out: |t| 301.15 + 5.0 * ((2.0 * std::f64::consts::PI * (t + 691200.0)) / 86400.0).sin(),
         setpoint: |occ, on| (if occ { 297.15 } else { 303.15 }) + (if on { -6.0 } else { 0.0 }),
     };
     let m = tick_optimal_start(COOLING_POS.as_bytes(), &reference, "optStaCoo", plant);
@@ -88,8 +85,9 @@ fn utilities_optimal_start_cooling_negative_start_documents_topt_divergence() {
 
 #[test]
 fn utilities_optimal_start_heating_negative_start_documents_topt_divergence() {
-    let reference =
-        parse_lbnl(&fixture_path("Utilities_Validation_OptimalStartHeating.txt"));
+    let reference = parse_lbnl(&fixture_path(
+        "Utilities_Validation_OptimalStartHeating.txt",
+    ));
     let plant = OptimalStartPlant {
         t_roo0: 294.15,
         k: 0.000005,
@@ -101,9 +99,10 @@ fn utilities_optimal_start_heating_negative_start_documents_topt_divergence() {
         t_set_coo: 297.15,
         t_out: |t| {
             283.15
-                + 10.0 * ((2.0 * std::f64::consts::PI * (t + 172800.0)) / 86400.0
-                    + std::f64::consts::PI)
-                    .sin()
+                + 10.0
+                    * ((2.0 * std::f64::consts::PI * (t + 172800.0)) / 86400.0
+                        + std::f64::consts::PI)
+                        .sin()
         },
         setpoint: |occ, on| (if occ { 294.15 } else { 288.15 }) + (if on { 6.0 } else { 0.0 }),
     };

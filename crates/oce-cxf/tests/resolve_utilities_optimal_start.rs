@@ -49,7 +49,8 @@ fn assert_import(
     inputs: usize,
     outputs: usize,
 ) {
-    let parsed: serde_json::Value = serde_json::from_str(fixture).expect("OptimalStart fixture JSON");
+    let parsed: serde_json::Value =
+        serde_json::from_str(fixture).expect("OptimalStart fixture JSON");
     let top = parsed["@graph"]
         .as_array()
         .expect("@graph array")
@@ -64,7 +65,10 @@ fn assert_import(
             .len(),
         child_blocks
     );
-    assert_eq!(top["S231:hasInput"].as_array().expect("inputs").len(), inputs);
+    assert_eq!(
+        top["S231:hasInput"].as_array().expect("inputs").len(),
+        inputs
+    );
     assert_eq!(
         top["S231:hasOutput"].as_array().expect("outputs").len(),
         outputs
@@ -160,12 +164,16 @@ fn golden_utilities_optimal_start_heating_cooling_modelgraph() {
 #[test]
 fn source_verified_utilities_optimal_start_none_imports() {
     const FIXTURE: &str = include_str!("fixtures/utilities/optimal_start_none.jsonld");
-    let parsed: serde_json::Value = serde_json::from_str(FIXTURE).expect("OptimalStart fixture JSON");
+    let parsed: serde_json::Value =
+        serde_json::from_str(FIXTURE).expect("OptimalStart fixture JSON");
     let top = parsed["@graph"]
         .as_array()
         .expect("@graph array")
         .iter()
-        .find(|node| node["@id"] == serde_json::json!("http://example.org#utilities.source.optimal_start_none"))
+        .find(|node| {
+            node["@id"]
+                == serde_json::json!("http://example.org#utilities.source.optimal_start_none")
+        })
         .expect("top OptimalStart composite node");
     assert_eq!(top["@type"], serde_json::json!(CLASS));
     assert_eq!(

@@ -4,7 +4,8 @@ use std::path::PathBuf;
 
 use crate::lbnl_validation_tick::{parse_lbnl, tick_chilled_water_plant_reset};
 
-const FIXTURE: &str = include_str!("../../oce-cxf/tests/fixtures/g36/chilled_water_plant_reset.jsonld");
+const FIXTURE: &str =
+    include_str!("../../oce-cxf/tests/fixtures/g36/chilled_water_plant_reset.jsonld");
 
 fn reference_path() -> PathBuf {
     PathBuf::from(env!("CARGO_MANIFEST_DIR")).join(
