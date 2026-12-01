@@ -54,12 +54,16 @@ pub(crate) const EXPECTED: &[DocExpectation] = &[
     },
     DocExpectation {
         rel: "Buildings/Controls/OBC/ASHRAE/G36/AHUs/MultiZone/VAV/Economizers/Subsequences/Limits/Common.jsonld",
-        counts: &[("grounding-failed", "error", 8)],
+        counts: &[
+            ("grounding-failed", "error", 8),
+        ],
         duplicate_triples: 0,
     },
     DocExpectation {
         rel: "Buildings/Controls/OBC/ASHRAE/G36/AHUs/MultiZone/VAV/Economizers/Subsequences/Limits/SeparateWithAFMS.jsonld",
-        counts: &[("grounding-failed", "error", 10)],
+        counts: &[
+            ("grounding-failed", "error", 10),
+        ],
         duplicate_triples: 0,
     },
     DocExpectation {
@@ -73,12 +77,16 @@ pub(crate) const EXPECTED: &[DocExpectation] = &[
     },
     DocExpectation {
         rel: "Buildings/Controls/OBC/ASHRAE/G36/AHUs/MultiZone/VAV/Economizers/Subsequences/Modulations/Reliefs.jsonld",
-        counts: &[("grounding-failed", "error", 4)],
+        counts: &[
+            ("grounding-failed", "error", 4),
+        ],
         duplicate_triples: 0,
     },
     DocExpectation {
         rel: "Buildings/Controls/OBC/ASHRAE/G36/AHUs/MultiZone/VAV/Economizers/Subsequences/Modulations/ReturnFan.jsonld",
-        counts: &[("conditional-guard-unknown-parameter", "error", 3)],
+        counts: &[
+            ("conditional-guard-unknown-parameter", "error", 3),
+        ],
         duplicate_triples: 0,
     },
     DocExpectation {
@@ -133,17 +141,21 @@ pub(crate) const EXPECTED: &[DocExpectation] = &[
     },
     DocExpectation {
         rel: "Buildings/Controls/OBC/ASHRAE/G36/AHUs/MultiZone/VAV/SetPoints/PlantRequests.jsonld",
-        counts: &[("conditional-guard-unknown-parameter", "error", 29)],
+        counts: &[
+            ("conditional-guard-unknown-parameter", "error", 29),
+        ],
         duplicate_triples: 0,
     },
     DocExpectation {
         rel: "Buildings/Controls/OBC/ASHRAE/G36/AHUs/MultiZone/VAV/SetPoints/ReliefDamper.jsonld",
-        counts: &[],
+        counts: &[
+        ],
         duplicate_triples: 0,
     },
     DocExpectation {
         rel: "Buildings/Controls/OBC/ASHRAE/G36/AHUs/MultiZone/VAV/SetPoints/ReliefFan.jsonld",
-        counts: &[],
+        counts: &[
+        ],
         duplicate_triples: 0,
     },
     DocExpectation {
@@ -158,12 +170,16 @@ pub(crate) const EXPECTED: &[DocExpectation] = &[
     },
     DocExpectation {
         rel: "Buildings/Controls/OBC/ASHRAE/G36/AHUs/MultiZone/VAV/SetPoints/ReturnFanAirflowTracking.jsonld",
-        counts: &[("grounding-failed", "error", 2)],
+        counts: &[
+            ("grounding-failed", "error", 2),
+        ],
         duplicate_triples: 0,
     },
     DocExpectation {
         rel: "Buildings/Controls/OBC/ASHRAE/G36/AHUs/MultiZone/VAV/SetPoints/ReturnFanDirectPressure.jsonld",
-        counts: &[("grounding-failed", "error", 4)],
+        counts: &[
+            ("grounding-failed", "error", 4),
+        ],
         duplicate_triples: 0,
     },
     DocExpectation {
@@ -172,7 +188,6 @@ pub(crate) const EXPECTED: &[DocExpectation] = &[
             ("class-not-found", "error", 1),
             ("conditional-guard-unknown-parameter", "error", 1),
             ("grounding-failed", "error", 2),
-            ("inactive-conditional-node", "error", 3),
             ("single-assignment", "error", 1),
             ("unresolved-reference", "error", 3),
         ],
@@ -180,7 +195,8 @@ pub(crate) const EXPECTED: &[DocExpectation] = &[
     },
     DocExpectation {
         rel: "Buildings/Controls/OBC/ASHRAE/G36/AHUs/MultiZone/VAV/SetPoints/SupplySignals.jsonld",
-        counts: &[],
+        counts: &[
+        ],
         duplicate_triples: 0,
     },
     DocExpectation {
@@ -203,7 +219,8 @@ pub(crate) const EXPECTED: &[DocExpectation] = &[
     },
     DocExpectation {
         rel: "Buildings/Controls/OBC/ASHRAE/G36/Generic/TimeSuppression.jsonld",
-        counts: &[],
+        counts: &[
+        ],
         duplicate_triples: 0,
     },
     DocExpectation {
@@ -211,7 +228,6 @@ pub(crate) const EXPECTED: &[DocExpectation] = &[
         counts: &[
             ("conditional-guard-unknown-parameter", "error", 1),
             ("grounding-failed", "error", 23),
-            ("inactive-conditional-node", "error", 2),
         ],
         duplicate_triples: 0,
     },
@@ -228,87 +244,118 @@ pub(crate) const EXPECTED: &[DocExpectation] = &[
     },
     DocExpectation {
         rel: "Buildings/Controls/OBC/ASHRAE/G36/TerminalUnits/CoolingOnly/Subsequences/ActiveAirFlow.jsonld",
-        counts: &[("grounding-failed", "error", 2)],
+        counts: &[
+            ("grounding-failed", "error", 2),
+        ],
         duplicate_triples: 0,
     },
     DocExpectation {
         rel: "Buildings/Controls/OBC/ASHRAE/G36/TerminalUnits/CoolingOnly/Subsequences/Alarms.jsonld",
-        counts: &[("grounding-failed", "error", 17)],
+        counts: &[
+            ("grounding-failed", "error", 17),
+        ],
         duplicate_triples: 0,
     },
     DocExpectation {
         rel: "Buildings/Controls/OBC/ASHRAE/G36/TerminalUnits/CoolingOnly/Subsequences/Dampers.jsonld",
-        counts: &[("grounding-failed", "error", 5)],
+        counts: &[
+            ("grounding-failed", "error", 5),
+        ],
         duplicate_triples: 0,
     },
     DocExpectation {
         rel: "Buildings/Controls/OBC/ASHRAE/G36/TerminalUnits/CoolingOnly/Subsequences/SystemRequests.jsonld",
-        counts: &[("grounding-failed", "error", 9)],
+        counts: &[
+            ("grounding-failed", "error", 9),
+        ],
         duplicate_triples: 0,
     },
     DocExpectation {
         rel: "Buildings/Controls/OBC/ASHRAE/G36/TerminalUnits/Reheat/Subsequences/Overrides.jsonld",
-        counts: &[],
+        counts: &[
+        ],
         duplicate_triples: 0,
     },
     DocExpectation {
         rel: "Buildings/Controls/OBC/ASHRAE/G36/ThermalZones/ControlLoops.jsonld",
-        counts: &[],
+        counts: &[
+        ],
         duplicate_triples: 0,
     },
     DocExpectation {
         rel: "Buildings/Controls/OBC/ASHRAE/G36/ThermalZones/ZoneStates.jsonld",
-        counts: &[],
+        counts: &[
+        ],
         duplicate_triples: 0,
     },
     DocExpectation {
         rel: "Buildings/Controls/OBC/ASHRAE/G36/Types/ASHRAEClimateZone.jsonld",
-        counts: &[("malformed-document", "error", 1)],
+        counts: &[
+            ("malformed-document", "error", 1),
+        ],
         duplicate_triples: 0,
     },
     DocExpectation {
         rel: "Buildings/Controls/OBC/ASHRAE/G36/Types/ControlEconomizer.jsonld",
-        counts: &[("malformed-document", "error", 1)],
+        counts: &[
+            ("malformed-document", "error", 1),
+        ],
         duplicate_triples: 0,
     },
     DocExpectation {
         rel: "Buildings/Controls/OBC/ASHRAE/G36/Types/CoolingCoil.jsonld",
-        counts: &[("malformed-document", "error", 1)],
+        counts: &[
+            ("malformed-document", "error", 1),
+        ],
         duplicate_triples: 0,
     },
     DocExpectation {
         rel: "Buildings/Controls/OBC/ASHRAE/G36/Types/EnergyStandard.jsonld",
-        counts: &[("malformed-document", "error", 1)],
+        counts: &[
+            ("malformed-document", "error", 1),
+        ],
         duplicate_triples: 0,
     },
     DocExpectation {
         rel: "Buildings/Controls/OBC/ASHRAE/G36/Types/FreezeStat.jsonld",
-        counts: &[("malformed-document", "error", 1)],
+        counts: &[
+            ("malformed-document", "error", 1),
+        ],
         duplicate_triples: 0,
     },
     DocExpectation {
         rel: "Buildings/Controls/OBC/ASHRAE/G36/Types/HeatingCoil.jsonld",
-        counts: &[("malformed-document", "error", 1)],
+        counts: &[
+            ("malformed-document", "error", 1),
+        ],
         duplicate_triples: 0,
     },
     DocExpectation {
         rel: "Buildings/Controls/OBC/ASHRAE/G36/Types/OutdoorAirSection.jsonld",
-        counts: &[("malformed-document", "error", 1)],
+        counts: &[
+            ("malformed-document", "error", 1),
+        ],
         duplicate_triples: 0,
     },
     DocExpectation {
         rel: "Buildings/Controls/OBC/ASHRAE/G36/Types/PressureControl.jsonld",
-        counts: &[("malformed-document", "error", 1)],
+        counts: &[
+            ("malformed-document", "error", 1),
+        ],
         duplicate_triples: 0,
     },
     DocExpectation {
         rel: "Buildings/Controls/OBC/ASHRAE/G36/Types/Title24ClimateZone.jsonld",
-        counts: &[("malformed-document", "error", 1)],
+        counts: &[
+            ("malformed-document", "error", 1),
+        ],
         duplicate_triples: 0,
     },
     DocExpectation {
         rel: "Buildings/Controls/OBC/ASHRAE/G36/Types/VentilationStandard.jsonld",
-        counts: &[("malformed-document", "error", 1)],
+        counts: &[
+            ("malformed-document", "error", 1),
+        ],
         duplicate_triples: 0,
     },
     DocExpectation {
@@ -316,7 +363,6 @@ pub(crate) const EXPECTED: &[DocExpectation] = &[
         counts: &[
             ("conditional-guard-unknown-parameter", "error", 33),
             ("grounding-failed", "error", 6),
-            ("inactive-conditional-node", "error", 19),
             ("single-assignment", "error", 7),
         ],
         duplicate_triples: 13,
@@ -326,14 +372,15 @@ pub(crate) const EXPECTED: &[DocExpectation] = &[
         counts: &[
             ("conditional-guard-unknown-parameter", "error", 28),
             ("grounding-failed", "error", 6),
-            ("inactive-conditional-node", "error", 20),
             ("single-assignment", "error", 3),
         ],
         duplicate_triples: 10,
     },
     DocExpectation {
         rel: "Buildings/Utilities/Plotters/Examples/BaseClasses/CoolingCoilValve.jsonld",
-        counts: &[("grounding-failed", "error", 10)],
+        counts: &[
+            ("grounding-failed", "error", 10),
+        ],
         duplicate_triples: 0,
     },
 ];
@@ -344,7 +391,6 @@ pub(crate) const AGGREGATE: CorpusAggregate = CorpusAggregate {
         ("conditional-guard-unknown-parameter", "error", 426),
         ("conditional-guard-unsupported", "error", 1),
         ("grounding-failed", "error", 214),
-        ("inactive-conditional-node", "error", 44),
         ("malformed-document", "error", 10),
         ("non-subset-construct", "error", 111),
         ("single-assignment", "error", 68),
@@ -358,12 +404,9 @@ pub(crate) const AGGREGATE: CorpusAggregate = CorpusAggregate {
         ("connection target not found", 51),
     ],
     inactive_conditional_messages: &[
-        ("connection targets an inactive conditional node", 12),
-        (
-            "inactive conditional node still carries active connections",
-            32,
-        ),
     ],
-    duplicates_by_code: &[("conditional-guard-unknown-parameter", 85)],
+    duplicates_by_code: &[
+        ("conditional-guard-unknown-parameter", 85),
+    ],
     duplicates_total: 85,
 };

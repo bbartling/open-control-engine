@@ -40,6 +40,19 @@ and a gate that accepted any text would restore exactly the false assurance desc
 `development` carries **0.6.0** from GitHub #720 (issue #683) on: the entries below are 0.6.0's
 so far, and no tag is cut by the bump.
 
+### Verification
+
+- **Utilities.OptimalStart and G36 ChilledWaterPlantReset flatten-and-replay evidence** (fork
+  `feat/g36-optimal-start-chw-reset`, pending upstream PR). Four flattened `Utilities.OptimalStart`
+  specializations and a flattened `ChilledWaterPlantReset` (`nPum=2`) load as source-verified CXF;
+  ModelGraph goldens, vendored LBNL/Dymola reference traces, and closed-loop replay tests compare
+  `tOpt`, `optOn`, and `yChiWatPlaRes` with Buildings validation tolerances. Positive-start cooling
+  and both ChilledWaterPlantReset instances match **101/101**; negative-start `tOpt` on heating and
+  cooling is **documented** at the recorded 67/101 and 37/101 baselines until discrete-origin
+  semantics are fixed. TrimAndRespond **9.5 vs 9.6** at t = 2160 s is recorded in
+  `docs/design/g36-trim-and-respond-topt-golden.md` with OpenModelica 1.27.2 confirming the pinned
+  OCE golden.
+
 ### Facade
 
 - **Breaking, in place: `Topology` shares every identity instead of copying it** (GitHub #823,
@@ -971,6 +984,11 @@ so far, and no tag is cut by the bump.
 
 ### CXF import and export
 
+- **Connections touching inactive conditional nodes are dropped** (fork contribution,
+  2026-12-01; issue #369). modelica-json G36 translations often leave `isConnectedTo` edges on
+  specialized-away conditional children (for example TrimAndRespond `have_hol = false`). The importer
+  now skips those edges instead of refusing with `inactive-conditional-node`. Emitters should still
+  prune wires; the vendored corpus expectation table is re-blessed (`vendored_corpus_delta`).
 - **Breaking: a property key carrying a Unicode format or control character is refused**
   (GitHub #822, issue #691; owner ruling of 2026-11-28). Any key of a `@graph` node, in any
   namespace and a `@`-keyword among them, that carries a `Cf` or `Cc` character is
