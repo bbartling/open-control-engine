@@ -74,9 +74,10 @@ parameter binding is different: an active leaf grounds its ordinary `S231:hasPar
 `S231:hasConstant` declarations, and its node-bearing classified `S231:hasInstance` parameter
 members, without filtering activity. Banned Modelica keys or `S231:isReplaceable` on an inactive
 node are tolerated. Root classification (rule 2) does not consult activity.
-Connections are not exempt: an active connection into or out of an inactive node rejects with
-the generic `inactive-conditional-node` diagnostic — prune conditional structure so inactive
-nodes take their connections with them.
+An active `S231:isConnectedTo` edge whose source or target is inactive is **dropped** at import
+(modelica-json translations often leave such wires). Emitters should still prune conditional
+structure so inactive nodes take their connections with them; the loader tolerates leftover
+wires as a compatibility measure (issue #369).
 
 ## Rule 1 — Composite discriminator (non-rejecting)
 
