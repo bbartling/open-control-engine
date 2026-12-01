@@ -9,6 +9,11 @@
     "root": "http://example.org#g36.ahu_supply_air_temp_reset",
     "own_composition": true
   },
+  "crates/oce-cxf/tests/fixtures/g36/chilled_water_plant_reset.jsonld": {
+    "upstream_class": "Buildings.Controls.OBC.ASHRAE.G36.Plants.Chillers.SetPoints.ChilledWaterPlantReset",
+    "root": "http://example.org#g36.source.chilled_water_plant_reset",
+    "own_composition": false
+  },
   "crates/oce-cxf/tests/fixtures/g36/cooling_only_active_air_flow.jsonld": {
     "upstream_class": "Buildings.Controls.OBC.ASHRAE.G36.TerminalUnits.CoolingOnly.Subsequences.ActiveAirFlow",
     "root": "http://example.org#g36.source.cooling_only_active_air_flow",
@@ -214,6 +219,11 @@
     "root": "http://example.org#g36.source.thermal_zones_zone_states",
     "own_composition": false
   },
+  "crates/oce-cxf/tests/fixtures/g36/chilled_water_plant_reset.jsonld": {
+    "upstream_class": "Buildings.Controls.OBC.ASHRAE.G36.Plants.Chillers.SetPoints.ChilledWaterPlantReset",
+    "root": "http://example.org#g36.source.chilled_water_plant_reset",
+    "own_composition": false
+  },
   "crates/oce-cxf/tests/fixtures/g36/trim_and_respond_have_hol_false.jsonld": {
     "upstream_class": "Buildings.Controls.OBC.ASHRAE.G36.Generic.TrimAndRespond",
     "root": "http://example.org#g36.source.trim_and_respond_have_hol_false",
@@ -227,6 +237,26 @@
   "crates/oce-cxf/tests/fixtures/g36/ventilation_zones_ashrae62_1_setpoints.jsonld": {
     "upstream_class": "Buildings.Controls.OBC.ASHRAE.G36.VentilationZones.ASHRAE62_1.Setpoints",
     "root": "http://example.org#g36.source.ventilation_zones_ashrae62_1_setpoints",
+    "own_composition": false
+  },
+  "crates/oce-cxf/tests/fixtures/utilities/optimal_start_cooling.jsonld": {
+    "upstream_class": "Buildings.Controls.OBC.Utilities.OptimalStart",
+    "root": "http://example.org#utilities.source.optimal_start_cooling",
+    "own_composition": false
+  },
+  "crates/oce-cxf/tests/fixtures/utilities/optimal_start_heating.jsonld": {
+    "upstream_class": "Buildings.Controls.OBC.Utilities.OptimalStart",
+    "root": "http://example.org#utilities.source.optimal_start_heating",
+    "own_composition": false
+  },
+  "crates/oce-cxf/tests/fixtures/utilities/optimal_start_heating_cooling.jsonld": {
+    "upstream_class": "Buildings.Controls.OBC.Utilities.OptimalStart",
+    "root": "http://example.org#utilities.source.optimal_start_heating_cooling",
+    "own_composition": false
+  },
+  "crates/oce-cxf/tests/fixtures/utilities/optimal_start_none.jsonld": {
+    "upstream_class": "Buildings.Controls.OBC.Utilities.OptimalStart",
+    "root": "http://example.org#utilities.source.optimal_start_none",
     "own_composition": false
   }
 }

@@ -1,0 +1,16 @@
+{
+  "class_path": "Utilities",
+  "scenario": "optimal_start_heating",
+  "signal": "tOpt",
+  "tier": "A",
+  "source": "OCE closed-loop HostTick replay against LBNL/Dymola Validation.OptimalStartHeating; negative simulation start t0=-172800 s",
+  "value_kind": "Real",
+  "compare_regime": "LBNL replay: |ΔtOpt| <= max(60 s, 0.02·|ref|) where tested; negative-start tOpt divergence documented, not a failing CI oracle",
+  "n_samples": 101,
+  "lbnl_reference": "crates/oce-conformance/tests/fixtures/lbnl/Utilities_Validation_OptimalStartHeating.txt",
+  "conformance_test": "crates/oce-conformance/tests/utilities_optimal_start_lbnl.rs",
+  "match_recorded": "tOpt 67/101, optOn 99/101 baseline (2026-12-01); investigate SampleTrigger/Pre origin or register known divergence",
+  "fixture": "crates/oce-cxf/tests/fixtures/utilities/optimal_start_heating.jsonld",
+  "design_note": "docs/design/g36-trim-and-respond-topt-golden.md",
+  "depends_on_oce_blocks": false
+}

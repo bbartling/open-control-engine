@@ -1,0 +1,16 @@
+{
+  "class_path": "G36",
+  "scenario": "chilled_water_plant_reset",
+  "signal": "yChiWatPlaRes",
+  "tier": "A",
+  "source": "OCE closed-loop HostTick replay against vendored LBNL/Dymola Validation.ChilledWaterPlantReset reference (Buildings pin a131864); not an independent hand derivation",
+  "value_kind": "Real",
+  "compare_regime": "LBNL replay: |Δy| < 1e-3 or one 1 s event step",
+  "n_samples": 101,
+  "lbnl_reference": "crates/oce-conformance/tests/fixtures/lbnl/Buildings_Controls_OBC_ASHRAE_G36_Plants_Chillers_SetPoints_Validation_ChilledWaterPlantReset.txt",
+  "conformance_test": "crates/oce-conformance/tests/g36_chilled_water_plant_reset_lbnl.rs",
+  "match_recorded": "plaRes 101/101, devRes 101/101 on yChiWatPlaRes (2026-12-01 parity pass)",
+  "fixture_status": "supported-runtime-sequence flattened source-verified composite",
+  "format": "provenance only; time series compared in-process against LBNL text export",
+  "depends_on_oce_blocks": false
+}
